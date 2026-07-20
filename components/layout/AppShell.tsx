@@ -2,11 +2,11 @@ import { ReactNode } from "react";
 import { Header } from "./Header";
 import { Sidebar } from "./Sidebar";
 
-interface AppShellProps {
+interface Props {
   children: ReactNode;
 }
 
-export function AppShell({ children }: AppShellProps) {
+export function AppShell({ children }: Props) {
   return (
     <div className="min-h-screen bg-slate-50">
       <Header />
